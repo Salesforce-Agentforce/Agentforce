@@ -1,0 +1,2 @@
+Agentforce is a Salesforce-focused project designed to streamline workflows, automate data interactions, and extend Salesforce functionality with custom metadata and Lightning components.
+This repository contains Apex classes, LWC components, and configuration to support a modern Salesforce development lifecycle.
